@@ -50,8 +50,9 @@
 
     // :focus - Avoid outline/boxShadow on buttons after mouseup
     &.focus,
-    &:focus {
-      outline: 0; // disable outline
+    &:focus-visible {
+      outline: 2px solid rgbs(33, 150, 243, 0.6);
+      outline-offset: 2px;
     }
   }
 
